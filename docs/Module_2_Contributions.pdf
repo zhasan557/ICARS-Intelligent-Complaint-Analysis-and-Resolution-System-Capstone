@@ -1,0 +1,149 @@
+%PDF-1.4
+%ICARS contribution report
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 5642 >>
+stream
+1.000 1.000 1.000 rg
+0.00 0 612.00 792.00 re f
+1.000 1.000 1.000 RG
+0.8 w 0.00 0 612.00 792.00 re S
+0.098 0.200 0.431 rg
+0.00 787 612.00 5.00 re f
+0.098 0.200 0.431 RG
+0.8 w 0.00 787 612.00 5.00 re S
+0.192 0.353 0.659 rg
+BT /F2 8 Tf 43 759 Td (ICARS / SE331 SOFTWARE ENGINEERING DESIGN CAPSTONE) Tj ET
+0.098 0.200 0.431 rg
+BT /F2 24 Tf 43 725 Td (Module 2 Contributions) Tj ET
+0.400 0.439 0.522 rg
+BT /F1 9.5 Tf 43 707.5 Td (AI Complaint Intelligence | Group 03 | Lab Section C1 | Fall 2026) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 43 686.5 Td (Contribution allocation follows the team responsibilities in the project proposal. Some implementation is consolidated) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 43 675.62 Td (in shared files; each member's contribution scope is identified below.) Tj ET
+1.000 1.000 1.000 rg
+43.00 532 526.00 131.80 re f
+0.835 0.867 0.910 RG
+0.8 w 43.00 532 526.00 131.80 re S
+0.192 0.353 0.659 rg
+43.00 532 3.5 3.50 re f
+0.098 0.200 0.431 rg
+BT /F2 14 Tf 56 640.24 Td (Anika Islam Tonne) Tj ET
+0.400 0.439 0.522 rg
+BT /F2 8.5 Tf 464 642.74 Td (ID 241-35-103) Tj ET
+0.192 0.353 0.659 rg
+BT /F2 8.2 Tf 56 625.04 Td (CATEGORY CLASSIFICATION | DEPARTMENT AND STAFF RECOMMENDATION) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 56 608.74 Td (- services/complaint_intelligence.php, lines 24-48 and 63-75 - category matching against existing database) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 56 597.94 Td (  categories; department routing and staff ranking by expertise and open workload.) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 56 584.14 Td (- includes/complaints.php - best-effort analysis hook during complaint submission; failures keep the) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 56 573.34 Td (  complaint intact.) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 56 559.54 Td (- database/schema.sql and database/migrations/006_complaint_intelligence.sql - recommendation persistence) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 56 548.74 Td (  structure for fresh installs and upgrades.) Tj ET
+1.000 1.000 1.000 rg
+43.00 417 526.00 107.20 re f
+0.835 0.867 0.910 RG
+0.8 w 43.00 417 526.00 107.20 re S
+0.192 0.353 0.659 rg
+43.00 417 3.5 3.50 re f
+0.098 0.200 0.431 rg
+BT /F2 14 Tf 56 500.44 Td (Raiyanuzzaman Khan) Tj ET
+0.400 0.439 0.522 rg
+BT /F2 8.5 Tf 464 502.94 Td (ID 241-35-118) Tj ET
+0.192 0.353 0.659 rg
+BT /F2 8.2 Tf 56 485.24 Td (PRIORITY AND SEVERITY ANALYSIS) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 56 468.94 Td (- services/complaint_intelligence.php, lines 49-61 - transparent urgency, safety and impact scoring,) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 56 458.14 Td (  including optional affected-user count detection.) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 56 444.34 Td (- tests/complaint_intelligence/run_tests.php - focused tests for severity/priority thresholds and missing) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 56 433.54 Td (  affected-user information, alongside shared rule coverage.) Tj ET
+1.000 1.000 1.000 rg
+43.00 228 526.00 181.00 re f
+0.835 0.867 0.910 RG
+0.8 w 43.00 228 526.00 181.00 re S
+0.192 0.353 0.659 rg
+43.00 228 3.5 3.50 re f
+0.098 0.200 0.431 rg
+BT /F2 14 Tf 56 385.24 Td (MD Zahid Hasan) Tj ET
+0.400 0.439 0.522 rg
+BT /F2 8.5 Tf 464 387.74 Td (ID 241-35-144) Tj ET
+0.192 0.353 0.659 rg
+BT /F2 8.2 Tf 56 370.04 Td (RESOLUTION GUIDANCE | REVIEW, ACCEPT, MODIFY AND REJECT) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 56 353.74 Td (- services/complaint_intelligence.php, lines 76-86 and 119-162 - resolved-case matching, generic guidance,) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 56 342.94 Td (  retry, retrieval, permissions and accept/modify/reject decision storage.) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 56 329.14 Td (- public/api/admin/complaints/recommendation.php and components/complaint_manage.php - protected review) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 56 318.34 Td (  controls and recommendation display.) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 56 304.54 Td (- public/assets/js/pages/admin-complaint.js and public/admin/complaint.php - browser submission and) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 56 293.74 Td (  authorized review page.) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 56 279.94 Td (- components/complaint_detail.php and includes/helpers.php - safe history rendering and recommendation) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 56 269.14 Td (  event labels.) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 56 255.34 Td (- includes/complaint_admin.php and public/staff/dashboard.php - assigned staff review queue; admin manual) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 56 244.54 Td (  correction uses the existing classification workflow.) Tj ET
+0.098 0.200 0.431 rg
+BT /F2 10.2 Tf 43 208.04 Td (Shared integration) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 43 192.74 Td (services/complaint_intelligence.php, shared lines 5-23 and 87-117, contains text helpers, rule setup, result assembly,) Tj ET
+0.125 0.169 0.239 rg
+BT /F1 8.5 Tf 43 182.24 Td (database context, failure handling and recommendation persistence. includes/app_init.php loads the service.) Tj ET
+0.941 0.957 0.980 rg
+43.00 136 526.00 34.00 re f
+0.878 0.906 0.945 RG
+0.8 w 43.00 136 526.00 34.00 re S
+0.098 0.200 0.431 rg
+BT /F1 8 Tf 54 155.24 Td (Implementation note: "AI" behavior is deterministic, explainable PHP rule analysis. It does not use a generative) Tj ET
+0.098 0.200 0.431 rg
+BT /F1 8 Tf 54 145.24 Td (model or external AI API. Recommendations are internal and admins can correct complaint classification.) Tj ET
+0.400 0.439 0.522 rg
+BT /F1 7.5 Tf 43 19.5 Td (ICARS | Module 2 contribution summary) Tj ET
+0.400 0.439 0.522 rg
+BT /F1 7.5 Tf 460 19.5 Td (SE331 | Fall 2026) Tj ET
+
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000036 00000 n 
+0000000085 00000 n 
+0000000142 00000 n 
+0000000278 00000 n 
+0000000348 00000 n 
+0000000423 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6117
+%%EOF
